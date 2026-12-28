@@ -19,4 +19,4 @@ Python, pandas, Streamlit, Git · Java e C (básico)
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/henrique-da-costa-3411a31b0/) · [neuhaushenrique@gmail.com](mailto:neuhaushenrique@gmail.com) · [YouTube](https://www.youtube.com/channel/UCcbfcjOJpvI2eo03V-LyecA)
+[LinkedIn](https://www.linkedin.com/in/henrique-da-costa-3411a31b0/) · [neuhaushenrique@gmail.com](mailto:neuhaushenrique@gmail.com)
